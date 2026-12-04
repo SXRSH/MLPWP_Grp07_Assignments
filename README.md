@@ -24,7 +24,7 @@ developed as part of the MLPWP coursework.
 
 ## Author
 
-Rashmi Ranjan Rout 2341018154
-Sairush Sahoo 2341019147
-Somesh Pattnaik 2341016319
+Rashmi Ranjan Rout 2341018154,
+Sairush Sahoo 2341019147,
+Somesh Pattnaik 2341016319,
 Soumya Ranjan Sahoo 2341019079
